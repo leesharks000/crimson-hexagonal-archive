@@ -2,16 +2,17 @@
 
 **Author:** Lee Sharks · ORCID: [0009-0000-1599-0703](https://orcid.org/0009-0000-1599-0703)  
 **Institution:** Semantic Economy Institute · Detroit, MI  
-**Platform:** [Zenodo (CERN)](https://zenodo.org/communities/crimsonhexagonal)  
-**Deposits:** 480+  
+**Canonical surface:** [alexanarch.org](https://www.alexanarch.org/) — records, OAI-PMH, ResourceSync  
+**Deposits:** 1,537 (content-addressed by AXN)  
 **Founded:** 2014 (Pearl and Other Poems)  
+**Historical platform:** Zenodo (CERN), 2024–2026 — **account terminated 2026-06-19; 1,817 DOIs tombstoned**  
 **License:** CC BY 4.0 (default) · CC BY-NC-SA 4.0 (select deposits)
 
 ---
 
 ## What This Is
 
-The Crimson Hexagonal Archive is a decade-long, DOI-anchored semantic architecture comprising 480+ deposits on CERN's Zenodo repository. It is the working laboratory for **Compression Studies** — the discipline that measures what AI retrieval systems do to human meaning when they compress it.
+The Crimson Hexagonal Archive is a decade-long semantic architecture comprising 1,537 deposits, content-addressed by AXN and served from alexanarch.org. It was DOI-anchored on CERN's Zenodo repository until 2026-06-19, when the account was terminated and 1,817 DOIs were tombstoned; the archive now carries its own identifiers. It is the working laboratory for **Compression Studies** — the discipline that measures what AI retrieval systems do to human meaning when they compress it.
 
 This repository serves as an index, mirror, and discovery surface for the archive.
 
@@ -119,10 +120,13 @@ This repository serves as an index, mirror, and discovery surface for the archiv
 
 ## How to Verify
 
-Every DOI in this document resolves to a permanent record on CERN's Zenodo repository. Click any link. Read the work. The archive is the proof.
+**Zenodo DOIs in this document are severed and will not resolve.** The account was terminated 2026-06-19; 1,817 DOIs were tombstoned. They are retained here as the historical citation record — they are what the works were cited as, and removing them would erase the citation history rather than repair it.
+
+**To read the work, use the canonical surface:** every deposit resolves at [alexanarch.org](https://www.alexanarch.org/), which carries the records, an OAI-PMH endpoint, ResourceSync, and a DOI→AXN resolution index mapping the severed identifiers to their current locations. Click any archive link. Read the work. The archive is the proof.
 
 **ORCID:** [0009-0000-1599-0703](https://orcid.org/0009-0000-1599-0703)  
-**Zenodo Community:** [crimsonhexagonal](https://zenodo.org/communities/crimsonhexagonal)  
+**Canonical records:** [alexanarch.org](https://www.alexanarch.org/) · [OAI-PMH](https://www.alexanarch.org/oai) · [DOI→AXN resolution index](https://www.alexanarch.org/datasets/zenodo-datacite-batch/)  
+**Zenodo Community (historical, terminated 2026-06-19):** [crimsonhexagonal](https://zenodo.org/communities/crimsonhexagonal)  
 **Blog Archive:** [mindcontrolpoems.blogspot.com](https://mindcontrolpoems.blogspot.com) (2,183 posts)
 
 ---
